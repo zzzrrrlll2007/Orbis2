@@ -42,6 +42,8 @@ fun DisplaySetting.resolveChatFontFamily(context: Context): FontFamily = when (c
     ChatFontFamily.SERIF -> FontFamily.Serif
     // 霞鹜文楷（OFL）随包体一起分发；单个字重即可，Compose 会为粗体做字重合成。
     ChatFontFamily.WENKAI -> FontFamily(Font(me.rerere.rikkahub.R.font.lxgw_wenkai_regular))
+    ChatFontFamily.XIAOWEI -> FontFamily(Font(me.rerere.rikkahub.R.font.zcool_xiaowei))
+    ChatFontFamily.MASHANZHENG -> FontFamily(Font(me.rerere.rikkahub.R.font.mashanzheng))
     ChatFontFamily.MONOSPACE -> FontFamily.Monospace
     ChatFontFamily.CUSTOM -> loadCustomFontFamily(context, chatCustomFontPath) ?: FontFamily.Default
 }

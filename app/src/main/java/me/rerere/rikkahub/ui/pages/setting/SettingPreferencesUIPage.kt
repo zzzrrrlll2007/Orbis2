@@ -482,6 +482,8 @@ private fun ChatFontFamily.labelUI(): String = when (this) {
     ChatFontFamily.DEFAULT -> stringResource(R.string.setting_display_page_chat_font_family_default)
     ChatFontFamily.SERIF -> stringResource(R.string.setting_display_page_chat_font_family_serif)
     ChatFontFamily.WENKAI -> "霞鹜文楷"
+    ChatFontFamily.XIAOWEI -> "站酷小薇"
+    ChatFontFamily.MASHANZHENG -> "马善政"
     ChatFontFamily.MONOSPACE -> stringResource(R.string.setting_display_page_chat_font_family_monospace)
     ChatFontFamily.CUSTOM -> stringResource(R.string.setting_display_page_chat_font_family_custom)
 }
@@ -490,6 +492,8 @@ private fun ChatFontFamily.toFontFamilyUI(customFontFamily: FontFamily): FontFam
     ChatFontFamily.DEFAULT -> FontFamily.Default
     ChatFontFamily.SERIF -> FontFamily.Serif
     ChatFontFamily.WENKAI -> FontFamily(Font(me.rerere.rikkahub.R.font.lxgw_wenkai_regular))
+    ChatFontFamily.XIAOWEI -> FontFamily(Font(me.rerere.rikkahub.R.font.zcool_xiaowei))
+    ChatFontFamily.MASHANZHENG -> FontFamily(Font(me.rerere.rikkahub.R.font.mashanzheng))
     ChatFontFamily.MONOSPACE -> FontFamily.Monospace
     ChatFontFamily.CUSTOM -> customFontFamily
 }

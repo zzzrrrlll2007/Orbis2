@@ -798,6 +798,12 @@ enum class ChatFontFamily {
     /** 霞鹜文楷：随 APK 打包的开源楷体（OFL），比系统 Serif 更接近手写。 */
     @SerialName("wenkai")
     WENKAI,
+    /** 站酷小薇：清秀细宋，长文更轻。 */
+    @SerialName("xiaowei")
+    XIAOWEI,
+    /** 马善政：毛笔手写，笔画张扬，适合短句。 */
+    @SerialName("mashanzheng")
+    MASHANZHENG,
     @SerialName("monospace")
     MONOSPACE,
 
